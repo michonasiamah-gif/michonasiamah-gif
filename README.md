@@ -1,4 +1,4 @@
-# Hi, I'm Michon Asiamah 👋
+# Hi, I'm Michon 👋
 
 ### Aspiring Software Developer | Computer Science Enthusiast
 
